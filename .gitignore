@@ -9,3 +9,4 @@ mochawesome-report/
 .env
 .env.*
 .DS_Store
+package-lock.json
