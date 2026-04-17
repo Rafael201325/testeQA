@@ -1,0 +1,27 @@
+{
+  "name": "teste-tecnico-qa-cypress",
+  "version": "1.0.0",
+  "description": "Automacao de testes end-to-end para o site Magento Demo Magebit.",
+  "private": true,
+  "scripts": {
+    "clean:reports": "node scripts/clean-reports.js",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --spec \"cypress/e2e/**/*.cy.js\"",
+    "cy:all": "cypress run",
+    "cy:auth": "cypress run --spec cypress/e2e/auth/register.cy.js,cypress/e2e/auth/login.cy.js",
+    "cy:full": "cypress run --spec cypress/e2e/full-flow.cy.js",
+    "cy:api": "cypress run --spec \"cypress/api/**/*.cy.js\"",
+    "test:e2e": "npm run clean:reports && npm run cy:run",
+    "test:api": "npm run clean:reports && npm run cy:api",
+    "test:full": "npm run clean:reports && npm run cy:full",
+    "test:report": "npm run clean:reports && npm run cy:all",
+    "report:web": "npm run test:e2e",
+    "report:api": "npm run test:api",
+    "report:full": "npm run test:full",
+    "test": "npm run cy:run"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0",
+    "cypress-mochawesome-reporter": "^3.8.2"
+  }
+}

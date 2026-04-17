@@ -1,0 +1,12 @@
+{
+  "demoCustomer": {
+    "email": "roni_cost@example.com",
+    "password": "roni_cost3@example.com"
+  },
+  "newCustomer": {
+    "firstName": "QA",
+    "lastName": "Automation",
+    "emailPrefix": "qa.automation",
+    "password": "Password123!"
+  }
+}

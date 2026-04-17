@@ -1,0 +1,10 @@
+{
+  "rootCategory": {
+    "id": "2",
+    "name": "Default Category"
+  },
+  "invalidSearch": {
+    "productName": "produto-inexistente-qa-999999",
+    "categoryId": "999999"
+  }
+}
